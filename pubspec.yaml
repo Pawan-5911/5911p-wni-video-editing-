@@ -1,0 +1,22 @@
+name: pawni5911_video_editor
+description: A professional dark-themed video editor using FFmpeg Kit with watermark support.
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  ffmpeg_kit_flutter_full_gpl: ^5.1.1
+  file_picker: ^5.4.5
+  path_provider: ^2.0.16
+  video_player: ^2.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
